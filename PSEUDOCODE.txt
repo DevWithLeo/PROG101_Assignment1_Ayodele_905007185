@@ -1,0 +1,30 @@
+Function Main
+    Declare String residentname, location, description, status, anotherReport
+
+    Output "SMART WASTE MANAGEMENT SYSTEM"
+    Output "Enter your name:"
+    Input residentName
+    Output "Enter the location of the garbage:"
+    Input location
+    Output "Describe the garbage problem:"
+    Input description
+    If location = "" or description = ""
+        Output "Error: Please provide all required information."
+        Output "Your report was not submitted."
+    Else
+        Assign status = "Pending"
+        Output "Your waste report has been submitted successfully!"
+        Output "Report Status: " & status
+    End
+    Output "Would you like to submit another report? (Yes/No)"
+    Input anotherReport
+    While anotherReport = "Yes"
+        Output "Enter your name:"
+        Input residentName
+        Output "Enter the location of the garbage:"
+        Input location
+        Output "Describe the garbage problem:"
+        Input description
+    End
+    Output "Thank You Very Much We Will Get Back To You Soon"
+End
